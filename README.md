@@ -1,4 +1,4 @@
-# SLT-Repro: Sign-to-Text, Word-Level Transformer
+# SLT: Sign-to-Text, Word-Level Transformer
 
 This repository is a **ready-to-run scaffold** to reproduce the core pipeline of the paper:
 > _Sign Language Translation with Text Clean-up and Word-level Transformer_.
