@@ -1,12 +1,11 @@
-# SLT-Repro: Minimal Reproduction Scaffold for 2210.13326 (Sign-to-Text, Word-Level Transformer)
+# SLT-Repro: Sign-to-Text, Word-Level Transformer
 
 This repository is a **ready-to-run scaffold** to reproduce the core pipeline of the paper:
-> _Sign Language Translation with Text Clean-up and Word-level Transformer_ (arXiv:2210.13326).
+> _Sign Language Translation with Text Clean-up and Word-level Transformer_.
 
 **Paper Link**: [https://arxiv.org/pdf/2210.13326](https://arxiv.org/pdf/2210.13326)
 
-It mirrors the main choices described in the paper:
-- Video features from a **3D CNN** (the paper uses **I3D trained on BSL-1K** and takes embeddings from `mixed_5c` on 64-frame windows, stride=8; we provide a **drop-in stub** using a torchvision video backbone so you can wire in your exact I3D).
+- Video features from a **3D CNN** (the paper uses **I3D trained on BSL-1K** and takes embeddings from `mixed_5c` on 64-frame windows, stride=8; this repo provides a **drop-in stub** using a torchvision video backbone so you can wire in your exact I3D).
 - **Word-level** Transformer (no BPE), small stack (3 encoder / 2 decoder layers), FFN=1024, **Adam lr=1e-3**, **beam=1**, long training.
 - Aggressive **text cleaning/normalization** to reduce vocabulary size and singletons.
 
